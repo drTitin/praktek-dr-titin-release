@@ -1,15 +1,1 @@
-{
-  "versionName": "1.1.2",
-  "versionCode": 7,
-  "notes": "Perbaikan kartu kasir agar seluruh kartu dan ikon tambah bisa diketuk, tanda Di keranjang, dan bar keranjang selalu terlihat.",
-  "android": {
-    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.2/Praktek_dr_Titin_Khasanah_v1.1.2.apk",
-    "sha256": "e5cfb9d3edd419b1202c243eccbf58182ef474bca31653b00b8094201c507a25",
-    "size": 98739257
-  },
-  "windows": {
-    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.2/Praktek_dr_Titin_Khasanah_Setup_v1.1.2.exe",
-    "sha256": "567f3bd7f25c7c59c31e47cb95e2e414c1e9f7cc65ab8d69c30b421d8d55cd2e",
-    "size": 15341529
-  }
-}
+{"versionName":"1.1.3","versionCode":8,"notes":"Perbaikan scan barcode agar aplikasi tidak langsung tertutup dan cek pembaruan selalu mengambil data terbaru.","android":{"url":"https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.3/Praktek_dr_Titin_Khasanah_v1.1.3.apk","sha256":"21142ea65159c8c542ec1714d3c5b767934da3b3b950649d34ac78320005e7d2","size":98804969},"windows":{"url":"https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.3/Praktek_dr_Titin_Khasanah_Setup_v1.1.3.exe","sha256":"b5231bc3f1fcdae0a269a5dda555adf98df5601f506291e95f615edd99cc5a88","size":15340724}}
