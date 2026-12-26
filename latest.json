@@ -1,15 +1,15 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 6,
-  "notes": "Perbaikan tulisan kasir yang bertumpuk pada font besar dan penambahan menu Pembaruan Aplikasi.",
+  "versionName": "1.1.2",
+  "versionCode": 7,
+  "notes": "Perbaikan kartu kasir agar seluruh kartu dan ikon tambah bisa diketuk, tanda Di keranjang, dan bar keranjang selalu terlihat.",
   "android": {
-    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.1/Praktek_dr_Titin_Khasanah_v1.1.1.apk",
-    "sha256": "9cd0b6f07b4634e4882cea464ba6e637bf57aebdaefa752498a98b0f298de7aa",
-    "size": 98706489
+    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.2/Praktek_dr_Titin_Khasanah_v1.1.2.apk",
+    "sha256": "e5cfb9d3edd419b1202c243eccbf58182ef474bca31653b00b8094201c507a25",
+    "size": 98739257
   },
   "windows": {
-    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.1/Praktek_dr_Titin_Khasanah_Setup_v1.1.1.exe",
-    "sha256": "bcf066efd7d81a33aae76e8355ba0ae82516e78b0c16a5952a9596618e3f6cad",
-    "size": 15335597
+    "url": "https://github.com/drTitin/praktek-dr-titin-release/releases/download/v1.1.2/Praktek_dr_Titin_Khasanah_Setup_v1.1.2.exe",
+    "sha256": "567f3bd7f25c7c59c31e47cb95e2e414c1e9f7cc65ab8d69c30b421d8d55cd2e",
+    "size": 15341529
   }
 }
